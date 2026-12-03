@@ -13,7 +13,7 @@
 <h1 align="center">👋 Hola, soy Marlon Pimienta España</h1>
 <p align="center">
   <b>Ingeniero Multimedia · Especialista en Automatización &amp; Developer</b><br>
-  📍 Bogotá, Colombia · 📱 +57 302 660 8286 · ✉️ marlonpimienta8a@gmail.com<br>
+  📍 Bogotá, Colombia · 📱 +57 311 457 4927 · ✉️ marlonpimienta8a@gmail.com<br>
   Disponible para trabajo presencial en Bogotá (horario flexible) o remoto · Inmediato
 </p>
 
@@ -21,14 +21,14 @@
   <a href="mailto:marlonpimienta8a@gmail.com" target="_blank">
     <img src="https://img.shields.io/badge/Email-marlonpimienta8a@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
-  <a href="https://linkedin.com/in/MarlonPimienta02" target="_blank">
+  <a href="https://www.linkedin.com/in/marlon-p-a05aa7282" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Marlon%20Pimienta%20España-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
   <a href="https://github.com/MarlonPimienta02" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-TU_USUARIO-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
-  <a href="https://wa.me/573026608286" target="_blank">
-    <img src="https://img.shields.io/badge/WhatsApp-+57%20302%20660%208286-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/>
+  <a href="https://wa.me/573114574927" target="_blank">
+    <img src="https://img.shields.io/badge/WhatsApp-+57%20311%20457%204927-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/>
   </a>
   <img src="https://komarev.com/ghpvc/?username=MarlonPimienta02&label=Visitas%20al%20perfil&color=0e75b6&style=for-the-badge"/>
 </p>
@@ -117,8 +117,8 @@ Actualmente soy **Especialista en Automatización & Developer** en Efiempresa y 
 
 <p align="center">
   <a href="mailto:marlonpimienta8a@gmail.com" target="_blank"><b>✉️ marlonpimienta8a@gmail.com</b></a> ·
-  <a href="https://wa.me/573026608286" target="_blank"><b>📱 +57 302 660 8286 (WhatsApp)</b></a> ·
-  <a href="https://linkedin.com/in/MarlonPimienta02" target="_blank"><b>💼 LinkedIn</b></a>
+  <a href="https://wa.me/573114574927" target="_blank"><b>📱 +57 311 457 4927 (WhatsApp)</b></a> ·
+  <a href="https://www.linkedin.com/in/marlon-p-a05aa7282" target="_blank"><b>💼 LinkedIn</b></a>
 </p>
 
 ---
