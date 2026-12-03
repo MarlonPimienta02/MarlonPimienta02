@@ -14,7 +14,7 @@
 <p align="center">
   <b>Ingeniero Multimedia · Especialista en Automatización &amp; Developer</b><br>
   📍 Bogotá, Colombia · 📱 +57 311 457 4927 · ✉️ marlonpimienta8a@gmail.com<br>
-  Disponible para trabajo presencial en Bogotá (horario flexible) o remoto · Inmediato
+  Disponible para trabajo presencial en Bogotá o remoto · Inmediato
 </p>
 
 <p align="center">
